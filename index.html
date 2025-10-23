@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cappuccino Grand Café - Mitte: A taste of Italy in Berlin. Enjoy authentic Italian coffee, handcrafted breakfast, homemade desserts in our cozy café at Tucholskystraße 36, 10117 Berlin.">
+    <meta name="keywords" content="cappuccino, cafe, berlin, mitte, italian coffee, breakfast, brunch, tucholskystraße, grand cafe">
+    <meta property="og:title" content="Cappuccino Grand Café - Mitte | Authentic Italian Coffee & Breakfast in Berlin">
+    <meta property="og:description" content="Best Coffee. Amore. Aperitivo. Experience authentic Italian café culture in the heart of Berlin Mitte.">
+    <meta property="og:image" content="images/hero.jpg">
+    <meta property="og:url" content="https://cappuccinograndcafe.de">
+    <title>Cappuccino Grand Café - Mitte | Authentic Italian Coffee & Breakfast in Berlin</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#home">CAPPUCCINO</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#location" class="nav-link">Location</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Cappuccino Grand Café</h1>
+            <p class="hero-subtitle">A Taste of Italy in the Heart of Berlin Mitte</p>
+            <p class="hero-tagline">Best Coffee • Amore • Aperitivo</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#location" class="btn btn-secondary">Visit Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Welcome to Cappuccino</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Experience authentic Italian café culture in the heart of Berlin Mitte.</p>
+                    <p>At Cappuccino Grand Café, we bring you a little taste of Italy with handcrafted breakfasts, authentic Italian coffee, and homemade desserts. Our cozy atmosphere and warm service create the perfect setting for your morning coffee, business lunch, or afternoon aperitivo.</p>
+                    <p>Located on charming Tucholskystraße, we've been serving our community with passion and dedication, offering everything from delightful egg dishes and scrumptious avocado creations to the finest espresso and cappuccino in Berlin.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">☕</div>
+                            <h3>Authentic Coffee</h3>
+                            <p>Premium Italian espresso and specialty drinks</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🥐</div>
+                            <h3>Fresh Breakfast</h3>
+                            <p>Handcrafted daily from 8:30 AM</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🍰</div>
+                            <h3>Homemade Desserts</h3>
+                            <p>Delicious cakes and pastries</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/interior-1.jpg" alt="Cappuccino Grand Café Interior" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Breakfast, Lunch, Coffee & Cake</p>
+            </div>
+            <div class="menu-categories">
+                <button class="menu-tab active" data-category="all">All</button>
+                <button class="menu-tab" data-category="breakfast">Breakfast</button>
+                <button class="menu-tab" data-category="coffee">Coffee Specials</button>
+                <button class="menu-tab" data-category="food">Food</button>
+                <button class="menu-tab" data-category="desserts">Desserts</button>
+            </div>
+            <div class="menu-grid">
+                <!-- Breakfast Items -->
+                <div class="menu-item" data-category="breakfast">
+                    <div class="menu-item-image">
+                        <img src="images/omelette.jpg" alt="Omelette" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Omelette Creations</h3>
+                        <p>Fresh eggs with your choice of fillings</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="breakfast">
+                    <div class="menu-item-image">
+                        <img src="images/granola.jpg" alt="Granola Bowl" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Granola Bowl</h3>
+                        <p>Homemade granola with fresh fruits and yogurt</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="breakfast">
+                    <div class="menu-item-image">
+                        <img src="images/croissant.jpg" alt="Fresh Croissants" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>French Croissants</h3>
+                        <p>Buttery, flaky croissants baked fresh daily</p>
+                    </div>
+                </div>
+
+                <!-- Coffee Items -->
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-item-image">
+                        <img src="images/cappuccino.jpg" alt="Cappuccino" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Cappuccino</h3>
+                        <p>Classic Italian cappuccino with perfect foam</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="coffee">
+                    <div class="menu-item-image">
+                        <img src="images/latte.jpg" alt="Latte" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Caffè Latte</h3>
+                        <p>Smooth espresso with steamed milk</p>
+                    </div>
+                </div>
+
+                <!-- Food Items -->
+                <div class="menu-item" data-category="food">
+                    <div class="menu-item-image">
+                        <img src="images/sandwich.jpg" alt="Club Sandwich" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Club Sandwich</h3>
+                        <p>Triple-decker with premium ingredients</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="images/cake.jpg" alt="Homemade Cake" loading="lazy">
+                    </div>
+                    <div class="menu-item-content">
+                        <h3>Homemade Cakes</h3>
+                        <p>Daily selection of fresh baked cakes</p>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-info">
+                <p class="menu-notice">Average price range: €10-20 per person</p>
+                <a href="https://cappuccinograndcafe.de/menu/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View Full Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">A Glimpse into Our World</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/exterior.jpg" alt="Cafe Exterior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Our Beautiful Terrace</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/interior-1.jpg" alt="Cafe Interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Cozy Interior</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/cappuccino.jpg" alt="Cappuccino" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Perfect Cappuccino</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/croissant.jpg" alt="Fresh Pastries" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Fresh Pastries</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/granola.jpg" alt="Healthy Options" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Healthy Breakfast</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/sandwich.jpg" alt="Delicious Food" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span>Gourmet Sandwiches</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hours Section -->
+    <section class="hours">
+        <div class="container">
+            <div class="hours-content">
+                <h2>Opening Hours</h2>
+                <div class="hours-grid">
+                    <div class="hours-day">
+                        <span class="day">Monday - Thursday</span>
+                        <span class="time">8:30 AM - 7:30 PM</span>
+                    </div>
+                    <div class="hours-day">
+                        <span class="day">Friday - Saturday</span>
+                        <span class="time">8:30 AM - 8:00 PM</span>
+                    </div>
+                    <div class="hours-day">
+                        <span class="day">Sunday</span>
+                        <span class="time">8:30 AM - 7:30 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Visit Us</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-block">
+                        <h3>Address</h3>
+                        <p>Tucholskystraße 36<br>10117 Berlin<br>Germany</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Phone</h3>
+                        <p><a href="tel:+493028444619">+49 30 28444619</a></p>
+                    </div>
+                    <div class="info-block">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/cappuccinograndcafemitte/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.facebook.com/cappuccinoberlin/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <h3>Website</h3>
+                        <p><a href="https://cappuccinograndcafe.de" target="_blank" rel="noopener noreferrer">cappuccinograndcafe.de</a></p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2427.5397447982843!2d13.394089776870165!3d52.52579957981543!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a851e4c1e3e3e3%3A0x1e1e1e1e1e1e1e1e!2sTucholskystra%C3%9Fe%2036%2C%2010117%20Berlin%2C%20Germany!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Cappuccino Grand Café Location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            <div class="contact-content">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone (Optional)</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="contact-sidebar">
+                    <div class="contact-card">
+                        <h3>Quick Contact</h3>
+                        <p>For reservations or inquiries, feel free to call us directly:</p>
+                        <a href="tel:+493028444619" class="contact-phone">+49 30 28444619</a>
+                    </div>
+                    <div class="contact-card">
+                        <h3>Rating</h3>
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-score">4.6/5</span>
+                        </div>
+                        <p class="rating-text">Based on Google reviews</p>
+                    </div>
+                </div>
+            </div>
+        </form-success" style="display: none;">
+                <p>Thank you for your message! We'll get back to you soon.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Cappuccino Grand Café</h3>
+                    <p>A taste of Italy in the heart of Berlin Mitte</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#location">Location</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Tucholskystraße 36<br>10117 Berlin, Germany</p>
+                    <p><a href="tel:+493028444619">+49 30 28444619</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Mon-Sun: 8:30 AM - 7:30 PM</p>
+                    <p>Fri-Sat: 8:30 AM - 8:00 PM</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Cappuccino Grand Café - Mitte. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"/>
+        </svg>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
